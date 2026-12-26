@@ -225,6 +225,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2023-54430/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2024-3157/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -405,6 +409,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-103052/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-103314/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -502,6 +510,10 @@
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-105014/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-105063/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -7881,6 +7893,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-146900/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-146958/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -8522,6 +8538,14 @@
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-150035/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-150061/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-150062/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -9634,6 +9658,10 @@
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-152337/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-152341/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -11001,6 +11029,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-156663/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-156665/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -11194,6 +11226,10 @@
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-157164/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-157195/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -11517,6 +11553,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-158772/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-158774/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -11593,6 +11633,14 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159023/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159106/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159120/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -11606,6 +11654,18 @@
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159194/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159300/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159307/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-159325/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -11633,11 +11693,75 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160075/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160082/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160086/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160087/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160093/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160128/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160132/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160189/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160190/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160191/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160203/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160204/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160205/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160207/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160211/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160212/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160219/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://imahian.github.io/Notes/CVEs/CVE-2026-160235/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
